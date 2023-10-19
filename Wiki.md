@@ -49,3 +49,4 @@ const { data } = useSanityQuery(query);
 </script>
 ```
 Nu wordt het voorbeeld ingeladen op je frontend-pagina.
+![image](https://github.com/IvarSchuyt/choices-choices-justify-your-tech-stack/assets/112855849/9d93f674-d9a4-49cc-b196-edd2c2078030)
