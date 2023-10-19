@@ -1,0 +1,2 @@
+# Keuze
+We begonnen de sprint met het onderzoeken welke frameworks en CMS's er eigenlijk zijn. Ik keek eerst naar de bekendste, maar degene die me het meeste opviel was het CMS 'sanity'. Ik zocht er wat meer informatie over op en het zag er best overzichtelijk uit. De voordelen van dit CMS komen aardig overeen met hygraph, wat we hiervoor gebruikt hebben. Dit zijn voordelen zoals: realtime-collaboration, eenvoudige integratie met frameworks en het maken van custom document types. 
