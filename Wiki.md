@@ -1,11 +1,14 @@
-# Keuze
+# Mijn tech-stack
+Ik gebruik deze sprint het CMS 'sanity.io' en de framework 'nuxt.js'.
+
+## Keuze
 We begonnen de sprint met het onderzoeken welke frameworks en CMS's er eigenlijk zijn. Ik keek eerst naar de bekendste, maar degene die me het meeste opviel was het CMS 'sanity.io'. Ik zocht er wat meer informatie over op en het zag er best overzichtelijk uit. De voordelen van dit CMS komen aardig overeen met hygraph, wat we hiervoor gebruikt hebben. Dit zijn voordelen zoals: realtime-collaboration, eenvoudige integratie met frameworks en het maken van custom document types. 
 
 Na het kiezen van mijn CMS moest ik een framework kiezen. Ik zocht op internet welke frameworks goed samenwerken met sanity. Het bleek dat sanity met vrijwel elk framework werkt, maar de documentatie was groter bij een aantal frameworks, waaronder nuxt. Nuxt was nog niet gekozen door mijn team, dus de keuze was al snel gemaakt. Wat extra vertrouwen gaf in mijn keuze was dat ik hoorde dat nuxt qua werking op sveltekit leek, wat ik hiervoor ook al had gebruikt.
 
-# Proces setup
+## Proces setup
 Het opzetten van sanity en het verbinden van het CMS met nuxt, was een stuk lastiger dan ik van te voren gehoopt had. Marco, Trisjan en ik hadden allemaal problemen bij het opstarten van onze projecten en we hielpen elkaar op discord. De setup van sanity was heel simpel; je maakt via de terminal een nieuw sanityproject aan door `npm -y create sanity@latest` in te voeren en de stappen te doorlopen. Daarna wil je het project verbinden en hier begon de verwarring. De [documentatie](https://www.sanity.io/docs/connect-your-content-to-nuxt3) gaf aan dat je een github-repository moest clonen naar je code en vervolgens `npm install` en `npm i @nuxtjs/sanity` in de terminal moest invoeren. Jammergenoeg werkte dit niet en na veel zoeken waren we op de missende stap gekomen: het invoeren van `npx nuxi init` in de terminal.
 
 Je hebt nu twee mapjes: 1 voor het CMS en 1 voor de framework waar je de frontend mee regelt. Voor beide mappen moet je een terminal openen, zodat je door middel van `sanity start` en `npm run dev` de CMS en pagina tegelijkertijd lokaal op kan starten.
 
-# Eerste stappen met de tech-stack
+## Eerste stappen met de tech-stack
