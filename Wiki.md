@@ -37,7 +37,7 @@ Vervolgens zorg je in 'index.js' dat deze content teruggekoppeld wordt aan de CM
 import pet from './pet'
 export const schemaTypes = [pet]
 ```
-Deze content is eigenlijk nog 'leeg' en moet ingevuld worden in je lokale sanity studio.
+Deze content is eigenlijk nog 'leeg' en moet ingevuld worden in je lokale sanity studio:
 ![image](https://github.com/IvarSchuyt/choices-choices-justify-your-tech-stack/assets/112855849/7b91d6ff-ed81-4f66-9105-596ee612d844)
 
 
