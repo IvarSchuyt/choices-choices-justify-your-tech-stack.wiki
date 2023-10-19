@@ -37,3 +37,11 @@ Vervolgens zorg je in 'index.js' dat deze content teruggekoppeld wordt aan de CM
 import pet from './pet'
 export const schemaTypes = [pet]
 ```
+In de nuxt-map ga je nu naar de juiste page en voeg je een query toe die de content weer ophaalt: 
+```js
+<script setup>
+const query = groq`*[_type == "pet"]`;
+const { data } = useSanityQuery(query);
+</script>
+```
+Nu wordt het voorbeeld ingeladen op je frontend-pagina.
