@@ -12,3 +12,23 @@ Het opzetten van sanity en het verbinden van het CMS met nuxt, was een stuk last
 Je hebt nu twee mapjes: 1 voor het CMS en 1 voor de framework waar je de frontend mee regelt. Voor beide mappen moet je een terminal openen, zodat je door middel van `sanity start` en `npm run dev` de CMS en pagina tegelijkertijd lokaal op kan starten.
 
 ## Eerste stappen met de tech-stack
+Het eerste wat je doet met sanity is content aanmaken. Ik heb tijdens het volgen van de documentatie als voorbeeld een huisdier aangemaakt. Ik maakte in de map 'schemas' een nieuw bestand genaamd 'pet.js' aan. Vervolgens voerde ik hier mijn content in:
+``` js
+export default {
+    name: 'pet',
+    type: 'document',
+    title: 'Pet',
+    fields: [
+      {
+        name: 'name',
+        type: 'string',
+        title: 'Name'
+      },
+      {
+        name: 'height',
+        type: 'string',
+        title: 'Height'
+      }
+    ]
+  }
+```
