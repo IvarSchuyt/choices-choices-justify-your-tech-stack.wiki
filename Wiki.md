@@ -1,4 +1,7 @@
 # Keuze
-We begonnen de sprint met het onderzoeken welke frameworks en CMS's er eigenlijk zijn. Ik keek eerst naar de bekendste, maar degene die me het meeste opviel was het CMS 'sanity'. Ik zocht er wat meer informatie over op en het zag er best overzichtelijk uit. De voordelen van dit CMS komen aardig overeen met hygraph, wat we hiervoor gebruikt hebben. Dit zijn voordelen zoals: realtime-collaboration, eenvoudige integratie met frameworks en het maken van custom document types. 
+We begonnen de sprint met het onderzoeken welke frameworks en CMS's er eigenlijk zijn. Ik keek eerst naar de bekendste, maar degene die me het meeste opviel was het CMS 'sanity.io'. Ik zocht er wat meer informatie over op en het zag er best overzichtelijk uit. De voordelen van dit CMS komen aardig overeen met hygraph, wat we hiervoor gebruikt hebben. Dit zijn voordelen zoals: realtime-collaboration, eenvoudige integratie met frameworks en het maken van custom document types. 
 
 Na het kiezen van mijn CMS moest ik een framework kiezen. Ik zocht op internet welke frameworks goed samenwerken met sanity. Het bleek dat sanity met vrijwel elk framework werkt, maar de documentatie was groter bij een aantal frameworks, waaronder nuxt. Nuxt was nog niet gekozen door mijn team, dus de keuze was al snel gemaakt. Wat extra vertrouwen gaf in mijn keuze was dat ik hoorde dat nuxt qua werking op sveltekit leek, wat ik hiervoor ook al had gebruikt.
+
+# Proces setup
+Het opzetten van sanity en het verbinden van het CMS met nuxt, was een stuk lastiger dan ik van te voren gehoopt had. De setup van sanity was heel simpel; je maakt via de terminal een nieuw sanityproject aan door `npm -y create sanity@latest` in te voeren en de stappen te doorlopen.
