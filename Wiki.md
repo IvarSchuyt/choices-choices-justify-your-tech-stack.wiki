@@ -32,3 +32,8 @@ export default {
     ]
   }
 ```
+Vervolgens zorg je in 'index.js' dat deze content teruggekoppeld wordt aan de CMS: 
+```js
+import pet from './pet'
+export const schemaTypes = [pet]
+```
