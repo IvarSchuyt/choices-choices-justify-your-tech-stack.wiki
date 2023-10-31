@@ -12,9 +12,7 @@ Na het doen van een lighthouse test voor desktop en mobiel schrok ik een beetje.
 ## Developer experience
 Tijdens het opzetten van de tech stack zocht ik op verschillende plekken naar de juiste documentatie. Ik zag al snel dat er een speciale documentatie was voor de combinatie van mijn framework en CMS. De documentatie is erg goed te volgen en is naar mijn mening [bijna compleet](https://github.com/IvarSchuyt/choices-choices-the-tech-stack/wiki/Wiki#proces-setup). Bij het opstarten miste ik nog 1 regel in de terminal die er voor zorgde dat ik kon starten. 
 
-Ik vind de routing van mijn framework erg fijn. Het lijkt heel erg op die van sveltekit, waar er ook een nieuwe route voor je wordt gemaakt wanneer je een nieuwe pagina maakt.
-
-Aardige documentatie, fijne routing (sveltekit) en handige devtool
+Ik vind de routing van mijn framework erg fijn. Het lijkt heel erg op die van sveltekit, waar er ook een nieuwe route voor je wordt gemaakt wanneer je een nieuwe pagina maakt. Nuxtjs heeft ook een devtool met super veel opties die erg handig voor je kunnen zijn als developer.
 
 ## Content management experience
 
