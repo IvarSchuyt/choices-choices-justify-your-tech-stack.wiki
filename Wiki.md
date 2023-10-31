@@ -15,7 +15,7 @@ Tijdens het opzetten van de tech stack zocht ik op verschillende plekken naar de
 Ik vind de routing van mijn framework erg fijn. Het lijkt heel erg op die van sveltekit, waar er ook een nieuwe route voor je wordt gemaakt wanneer je een nieuwe pagina maakt. Nuxtjs heeft ook een devtool met super veel opties die erg handig voor je kunnen zijn als developer.
 
 ## Content management experience
-
+Het CMS is me erg bevallen. Het is een super simpele en overzichtelijk systeem. De learning-curve is erg klein en ik denk dat de gemiddelde opdrachtgever dut een fijne CMS vindt. Ook als developer wen je er redelijk snel aan en hoef je maar in een paar in een paar bestanden dingen aan te passen.
 
 
 
