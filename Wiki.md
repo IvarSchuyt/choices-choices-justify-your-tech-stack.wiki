@@ -1,7 +1,7 @@
 # Tech stack Nuxt/Sanity
 
 ## User experience
-De doelgroep van mijn site is iedereen die een abonnement heeft bij de OBA. Ze willen een duidelijk overzicht van wat ze allemaal doen en kunnen met hun abonnement.
+De doelgroep van mijn site is iedereen die een abonnement heeft bij de OBA. Ze willen een duidelijk overzicht van wat ze allemaal doen en nog extra kunnen met hun abonnement. 
 
 ## Developer experience
 ## Content management experience
