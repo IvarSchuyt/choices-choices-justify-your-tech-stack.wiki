@@ -1,1 +1,1 @@
-a
+![image](https://github.com/IvarSchuyt/choices-choices-justify-your-tech-stack/assets/112855849/46da3fc2-d8d9-4e68-8d1f-465f3b744289)
