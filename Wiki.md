@@ -1,6 +1,6 @@
 # Tech stack Nuxt/Sanity
 
-## Keuze van mijn tech stack
+## Keuze voor mijn tech stack
 Tijdens de introductie van deze opdracht kregen we te horen dat we op jamstack moesten zoeken naar een tech stack die we uit wilden proberen. Voor mijn doelgroep waren de belangrijkste punten accessibility en performance. Er zijn een hele hoop verschillende leden van de OBA, waaronder ouderen en (visueel) gehandicapte mensen.
 
 Na wat rondgekeken te hebben besloot ik om als eerste een CMS te kiezen en vervolgens een framework wat daar bij aansluit. Ik koos voor het CMS 'sanity.io', omdat ik geen zin had in een ingewikkeld CMS en wat klinkt er simpeler dan Sanity. Toen ik wat dieper inging op Sanity, zag ik dat het er super overzichtelijk en simpel uitzag en dat leek me erg fijn om mee te werken. Op de site van sanity stond dat het met heel veel frameworks werkte.
