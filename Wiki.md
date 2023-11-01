@@ -1,7 +1,9 @@
 # Tech stack Nuxt/Sanity
 
 ## Keuze van mijn tech stack
-Tijdens de introductie van deze opdracht kregen we te horen dat we op jamstack moesten zoeken naar een tech stack die we uit wilden proberen. Na wat rondgekeken te hebben besloot ik om als eerste een CMS te kiezen en vervolgens een framework wat daar bij aansluit. Ik koos voor het CMS 'sanity.io', omdat ik geen zin had in een ingewikkeld CMS en wat klinkt er simpeler dan Sanity. Toen ik wat dieper inging op Sanity, zag ik dat het er super overzichtelijk en simpel uitzag en dat leek me erg fijn om mee te werken. Op de site van sanity stond dat het met heel veel frameworks werkte. Precies toen ik na aan het denken was over mijn framework, vroeg ik wat raad aan Cyd en ze zei dat Nuxtjs redelijk wat lijkt op Sveltekit en toen was ik verkocht. Mijn keuze stond vast toen ik op internet officiële documentatie vond van Nuxt en Sanity, het zag er veelbelovend uit.
+Tijdens de introductie van deze opdracht kregen we te horen dat we op jamstack moesten zoeken naar een tech stack die we uit wilden proberen. Na wat rondgekeken te hebben besloot ik om als eerste een CMS te kiezen en vervolgens een framework wat daar bij aansluit. Ik koos voor het CMS 'sanity.io', omdat ik geen zin had in een ingewikkeld CMS en wat klinkt er simpeler dan Sanity. Toen ik wat dieper inging op Sanity, zag ik dat het er super overzichtelijk en simpel uitzag en dat leek me erg fijn om mee te werken. Op de site van sanity stond dat het met heel veel frameworks werkte.
+
+Precies toen ik na aan het denken was over mijn framework, vroeg ik wat raad aan Cyd en ze zei dat Nuxtjs redelijk wat lijkt op Sveltekit en toen was ik verkocht. Mijn keuze stond vast toen ik op internet officiële documentatie vond van Nuxt en Sanity, het zag er veelbelovend uit.
 
 ## User experience
 De doelgroep van mijn site is iedereen die een abonnement heeft bij de OBA. Ze willen een duidelijk overzicht van wat ze allemaal doen en nog extra kunnen met hun abonnement. Ook willen ze natuurlijk een snelle en toegankelijke site.
