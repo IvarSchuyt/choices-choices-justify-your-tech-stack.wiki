@@ -9,6 +9,10 @@ De doelgroep van mijn site is iedereen die een abonnement heeft bij de OBA. Ze w
 
 Na het doen van een lighthouse test voor desktop en mobiel schrok ik een beetje. De performance van mijn pagina is erg slecht. Ook kan de accessibility wat beter. Dat de accessibility niet voldoende is, had ik al verwacht. Ik kreeg het namelijk niet voor elkaar om een 'head' toe te voegen aan mijn pagina. Daardoor kon ik dus geen titel en taal aan de pagina. De performance is dus ook niet goed en dat komt volgens de lighthouse door node_modules. Ik weet nog niet hoe ik dit op kan lossen, maar ik denk dat ik de modules moet laten negeren.
 
+Nadat ik dit probleem aan Marco vertelde, zei hij dat ik gewoon handmatig een head in mijn pagina kon zetten. Dit loste al mijn problemen in 1 klap op.
+![image](https://github.com/IvarSchuyt/choices-choices-justify-your-tech-stack/assets/112855849/292d2eb8-2011-4685-8cc6-25682e655122)
+
+
 ## Developer experience
 Tijdens het opzetten van de tech stack zocht ik op verschillende plekken naar de juiste documentatie. Ik zag al snel dat er een speciale documentatie was voor de combinatie van mijn framework en CMS. De documentatie is erg goed te volgen en is naar mijn mening [bijna compleet](https://github.com/IvarSchuyt/choices-choices-the-tech-stack/wiki/Wiki#proces-setup). Bij het opstarten miste ik nog 1 regel in de terminal die er voor zorgde dat ik kon starten. 
 
