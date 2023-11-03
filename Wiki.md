@@ -29,5 +29,5 @@ Ik vind de routing van mijn framework erg fijn. Het lijkt heel erg op die van sv
 ## Content management experience
 Het CMS is me erg bevallen. Het is een super simpele en overzichtelijk systeem. De learning-curve is erg klein en ik denk dat de gemiddelde opdrachtgever dut een fijne CMS vindt. Ook als developer wen je er redelijk snel aan en hoef je maar in een paar in een paar bestanden dingen aan te passen. Na met het CMS gewerkt te hebben, denk ik dat je als opdrachtgever 0 codekennis nodig hebt om de contentvelden in te vullen.
 
-
-
+## Presentatie
+![e967b3de-9858-44d0-914f-ab2e708a41cd](https://github.com/IvarSchuyt/choices-choices-justify-your-tech-stack/assets/112855849/5ff517f9-33b5-48b1-9a78-25e24b23e364)
