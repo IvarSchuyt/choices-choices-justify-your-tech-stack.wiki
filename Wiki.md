@@ -31,3 +31,5 @@ Het CMS is me erg bevallen. Het is een super simpele en overzichtelijk systeem. 
 
 ## Presentatie
 ![e967b3de-9858-44d0-914f-ab2e708a41cd](https://github.com/IvarSchuyt/choices-choices-justify-your-tech-stack/assets/112855849/5ff517f9-33b5-48b1-9a78-25e24b23e364)
+
+Ik heb in de laatste week van sprint 15 mijn tech stack gepresenteerd voor de groep. Ik kreeg als feedback dat ik wat meer uit de ogen van een contentmanager moest kijken in plaats van die van een developer. Dit ging over het onderdeel CMX.
